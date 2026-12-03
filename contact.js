@@ -1,90 +1,60 @@
-// 1. CONTACT FORM
 
 const contactForm = document.getElementById("contactForm");
-
 const formStatus = document.getElementById("formStatus");
 
-
-// Get existing responses from localStorage
-function getResponses() {
-
-    return JSON.parse(
-        localStorage.getItem("responses")
-    ) || [];
-
-}
-
-// 2. FORM SUBMISSION
-
-contactForm.addEventListener("submit", function (event) {
-
-    // Prevent page refresh
+contactForm.addEventListener("submit", async function (event) {
     event.preventDefault();
 
-    // Get input values
     const name = document.getElementById("name").value.trim();
-
     const email = document.getElementById("email").value.trim();
-
     const subject = document.getElementById("subject").value.trim();
-
     const message = document.getElementById("message").value.trim();
 
-    // Validate empty fields
     if (!name || !email || !subject || !message) {
-
-        formStatus.textContent = "Please fill all the fields.";
-
+        formStatus.textContent = "Please fill in all fields.";
         return;
-
     }
 
-    // Validate email
     const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
     if (!emailPattern.test(email)) {
-
         formStatus.textContent = "Please enter a valid email address.";
-
         return;
-
     }
 
+    const submitButton = contactForm.querySelector('button[type="submit"]');
+    submitButton.disabled = true;
+    formStatus.textContent = "Sending your message...";
 
-    // Create response object
-    const response = {
+    try {
+        const response = await fetch(SCRIPT_URL, {
+            method: "POST",
+            body: JSON.stringify({
+                action: "submit",
+                name,
+                email,
+                subject,
+                message
+            })
+        });
 
-        name: name,
+        const result = await response.json();
 
-        email: email,
+        if (!result.success) {
+            throw new Error(result.message || "Unable to send message.");
+        }
 
-        subject: subject,
+        formStatus.textContent = "Your message has been sent successfully!";
+        formStatus.style.color = "green";
+        contactForm.reset();
 
-        message: message,
+    } catch (error) {
+        console.error("Contact form error:", error);
+        formStatus.textContent =
+            "Unable to send your message. Please try again.";
+        formStatus.style.color = "red";
 
-        timestamp: new Date().toLocaleString()
-
-    };
-
-
-    // Get previous responses
-    let responses = getResponses();
-
-
-    // Add new response
-    responses.push(response);
-
-
-    // Store responses in JSON format
-    localStorage.setItem(
-        "responses",
-        JSON.stringify(responses)
-    );
-
-    formStatus.textContent = "Your message has been sent successfully!";
-
-    formStatus.style.color = "green";
-
-    contactForm.reset();
-
+    } finally {
+        submitButton.disabled = false;
+    }
 });
