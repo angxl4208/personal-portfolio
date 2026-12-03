@@ -1,7 +1,4 @@
-
-// ======================================
 // 1. ADMIN LOGIN ELEMENTS
-// ======================================
 
 const adminForm = document.getElementById("adminForm");
 
@@ -26,10 +23,7 @@ const logoutBtn = document.getElementById("logoutBtn");
 const ADMIN_USERNAME = "admin";
 const ADMIN_PASSWORD = "admin123";
 
-
-// ======================================
 // 2. SHOW / HIDE PASSWORD
-// ======================================
 
 togglePassword.addEventListener("click", function () {
 
@@ -49,10 +43,7 @@ togglePassword.addEventListener("click", function () {
 
 });
 
-
-// ======================================
 // 3. ADMIN LOGIN
-// ======================================
 
 adminForm.addEventListener("submit", function (event) {
 
@@ -96,10 +87,7 @@ adminForm.addEventListener("submit", function (event) {
 
 });
 
-
-// ======================================
 // 4. RETRIEVE RESPONSES
-// ======================================
 
 function displayResponses() {
 
@@ -154,10 +142,7 @@ function displayResponses() {
 
 }
 
-
-// ======================================
 // 5. ADMIN LOGOUT
-// ======================================
 
 logoutBtn.addEventListener("click", function () {
 
