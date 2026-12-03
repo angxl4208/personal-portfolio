@@ -1,7 +1,4 @@
-
-// ======================================
 // 1. LIGHT AND DARK THEME TOGGLE
-// ======================================
 
 const themeToggle = document.getElementById("themeToggle");
 
@@ -10,7 +7,6 @@ let savedTheme = localStorage.getItem("theme") || "dark";
 
 document.documentElement.setAttribute("data-theme", savedTheme);
 
-// Update theme button icon
 function updateThemeIcon() {
 
     if (savedTheme === "dark") {
