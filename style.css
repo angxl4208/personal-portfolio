@@ -1,7 +1,4 @@
-
-/* =================================
-   1. GLOBAL STYLES
-================================= */
+/* 1. GLOBAL STYLES */
 
 * {
     margin: 0;
@@ -60,10 +57,7 @@ textarea {
     font-family: inherit;
 }
 
-
-/* =================================
-   2. NAVIGATION BAR
-================================= */
+/* 2. NAVIGATION BAR */
 
 header {
     width: 100%;
@@ -166,10 +160,7 @@ header {
     border-radius: 5px;
 }
 
-
-/* =================================
-   4. HOME SECTION
-================================= */
+/* 4. HOME SECTION */
 
 .home {
     min-height: 85vh;
@@ -221,10 +212,7 @@ header {
     flex-wrap: wrap;
 }
 
-
-/* =================================
-   5. BUTTONS
-================================= */
+/* 5. BUTTONS */
 
 .btn {
     display: inline-block;
@@ -255,10 +243,7 @@ header {
     color: #ffffff;
 }
 
-
-/* =================================
-   6. ABOUT SECTION
-================================= */
+/* 6. ABOUT SECTION */
 
 #about {
     background: var(--secondary-bg);
@@ -299,10 +284,7 @@ header {
     margin: 5px 0;
 }
 
-
-/* =================================
-   7. SKILLS SECTION
-================================= */
+/* 7. SKILLS SECTION */
 
 .skills-container {
     max-width: 950px;
@@ -328,10 +310,7 @@ header {
     transform: translateY(-6px);
 }
 
-
-/* =================================
-   8. PROJECTS SECTION
-================================= */
+/* 8. PROJECTS SECTION */
 
 #projects {
     background: var(--secondary-bg);
@@ -376,10 +355,7 @@ header {
     font-weight: 600;
 }
 
-
-/* =================================
-   9. CERTIFICATIONS SECTION
-================================= */
+/* 9. CERTIFICATIONS SECTION */
 
 .certifications-container {
     display: grid;
@@ -411,10 +387,7 @@ header {
     color: var(--secondary-text);
 }
 
-
-/* =================================
-   10. RESUME SECTION
-================================= */
+/* 10. RESUME SECTION */
 
 #resume {
     background: var(--secondary-bg);
@@ -426,10 +399,7 @@ header {
     margin-bottom: 25px;
 }
 
-
-/* =================================
-   11. CONTACT SECTION
-================================= */
+/* 11. CONTACT SECTION */
 
 .contact-description {
     text-align: center;
@@ -484,10 +454,7 @@ header {
     font-size: 14px;
 }
 
-
-/* =================================
-   12. ADMIN LOGIN SECTION
-================================= */
+/* 12. ADMIN LOGIN SECTION */
 
 #admin {
     background: var(--secondary-bg);
@@ -526,10 +493,7 @@ header {
     cursor: pointer;
 }
 
-
-/* =================================
-   13. ADMIN DASHBOARD
-================================= */
+/* 13. ADMIN DASHBOARD */
 
 #responsesSection {
     max-width: 1150px;
@@ -599,10 +563,7 @@ td {
     padding: 25px;
 }
 
-
-/* =================================
-   14. FOOTER
-================================= */
+/* 14. FOOTER */
 
 footer {
     background: var(--secondary-bg);
@@ -613,10 +574,7 @@ footer {
     border-top: 1px solid var(--border-color);
 }
 
-
-/* =================================
-   15. RESPONSIVE DESIGN
-================================= */
+/* 15. RESPONSIVE DESIGN */
 
 @media (max-width: 1000px) {
 
