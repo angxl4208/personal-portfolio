@@ -1,7 +1,4 @@
-
-// ======================================
 // 1. CONTACT FORM
-// ======================================
 
 const contactForm = document.getElementById("contactForm");
 
@@ -17,10 +14,7 @@ function getResponses() {
 
 }
 
-
-// ======================================
 // 2. FORM SUBMISSION
-// ======================================
 
 contactForm.addEventListener("submit", function (event) {
 
@@ -36,7 +30,6 @@ contactForm.addEventListener("submit", function (event) {
 
     const message = document.getElementById("message").value.trim();
 
-
     // Validate empty fields
     if (!name || !email || !subject || !message) {
 
@@ -45,7 +38,6 @@ contactForm.addEventListener("submit", function (event) {
         return;
 
     }
-
 
     // Validate email
     const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -89,14 +81,10 @@ contactForm.addEventListener("submit", function (event) {
         JSON.stringify(responses)
     );
 
-
-    // Display success message
     formStatus.textContent = "Your message has been sent successfully!";
 
     formStatus.style.color = "green";
 
-
-    // Clear form
     contactForm.reset();
 
 });
