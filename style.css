@@ -263,7 +263,53 @@ header h1 {
     color: var(--text-muted);
     font-variant-numeric: tabular-nums; /* numbers line up neatly */
 }
- 
+
+/* Projects Section - Same layout as Work Experience */
+
+.section-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.pro-item {
+    padding: 30px 0;
+    border-top: 1px solid #ddd;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.pro-item h3 {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.pro-item:hover h3 {
+    color: var(--accent);
+}
+
+.pro-place {
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 8px;
+    width: 100%;
+}
+
+.tech {
+    display: inline-block;
+    width: fit-content;
+    font-size: 13px;
+    font-weight: 600;
+    color: #555;
+    background-color: #eaeaea;
+    padding: 7px 10px;
+    border-radius: 4px;
+    margin: 0;
+}
+
+.pro-item:last-child {
+    border-bottom: 1px solid #ddd;
+}
  
 .form-group {
     margin-bottom: 24px;
@@ -301,8 +347,6 @@ textarea:focus {
     border-color: var(--accent);
 }
  
- 
- 
 #admin-login {
     display: none;
 }
@@ -335,7 +379,6 @@ footer {
     font-size: 0.9rem;
     color: var(--text-muted);
 }
- 
  
 /* ---------------------------------------------------------
    12. MOBILE SCREENS
