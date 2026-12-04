@@ -1,15 +1,13 @@
-
 # Personal Portfolio Website
 
-A responsive personal portfolio website developed using HTML, CSS, and JavaScript.
+A responsive personal portfolio website developed using HTML, CSS, and JavaScript to showcase my education, work experience, and projects.
 
 ## Features
 - Personal introduction and education details
-- Technical skills and projects
-- Certifications section
-- Resume viewing and downloading
+- Work experience and internship details
+- Projects showcase with descriptions and technologies used
 - Contact form integrated with Google Sheets
-- Admin login and response dashboard
+- Admin login and user response viewing
 - Light and dark theme toggle
 
 ## Technologies Used
